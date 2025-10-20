@@ -1,0 +1,150 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f0f0f0;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ===== HEADER ===== */
+header {
+  background: #e0e0e0;
+  color: #333;
+  padding: 15px 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.header-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin: 10px 0;
+}
+
+nav {
+  display: flex;
+  gap: 1rem;
+  margin-top: 10px;
+}
+
+/* Botões do menu */
+.nav-btn {
+  padding: 8px 18px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #fff;
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+.nav-btn:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+
+.nav-btn.blue { background: #4a90e2; }
+.nav-btn.green { background: #50c878; }
+.nav-btn.orange { background: #ff914d; }
+
+/* ===== MAIN ===== */
+.container {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  padding: 3rem;
+  justify-items: center;
+}
+
+.card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  width: 100%;
+  max-width: 420px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+h2 {
+  color: #4a4a4a;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: 500;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+/* Botões gerais */
+button {
+  background: #4a90e2;
+  color: white;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #357abd;
+}
+
+.converter-box {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.selects {
+  display: flex;
+  gap: 10px;
+  margin-top: 0.5rem;
+}
+
+#result, #totalPrice {
+  text-align: center;
+  font-weight: 600;
+  margin-top: 1rem;
+  color: #555;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: #e0e0e0;
+  color: #333;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  margin-top: auto;
+  border-top: 1px solid #ccc;
+}
